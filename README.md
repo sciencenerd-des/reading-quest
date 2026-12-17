@@ -18,6 +18,12 @@ No backend: the page fetches `data/reading.json` and computes everything (goal, 
 | `assets/covers/*.svg` | Original hand-made cover art (300×450 SVG), one per book |
 | `stats.js` | `node stats.js [--json] [YYYY-MM-DD]` prints what the site shows |
 
+## Visitor mode (this browser only)
+
+Choose **Start your own log on this device** on the homepage. The visitor page starts with an empty log and keeps sessions in a separate browser storage key. It does not fetch the published reading dataset, upload sessions, sync devices, or use the owner's pending queue. Use the visitor page’s clear button to remove only your visitor log. Anyone sharing this browser profile can view it; do not treat it as an encrypted diary.
+
+Run the local-mode regression suite with `node --test tests/visitor.test.cjs`.
+
 ## Updating (one command)
 
 ```bash

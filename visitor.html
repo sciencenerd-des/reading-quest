@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Reading Quest · My device log</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/visitor.css">
+</head>
+<body class="device-page">
+<main class="device-log">
+  <p><a href="./">Back to the published Reading Quest</a></p>
+  <header>
+    <p class="eyebrow">Reading Quest</p>
+    <h1>My device log</h1>
+    <p>Your own pages, minutes and streak. This starts empty and never changes the published log.</p>
+    <p class="muted">Entries stay in this browser profile, not in an account or on a server. Anyone using this profile can see them. Clearing this site's browser data removes them.</p>
+  </header>
+  <noscript><p>This local log needs JavaScript. No entries are sent to a server.</p></noscript>
+  <section class="card" aria-labelledby="device-form-heading">
+    <h2 id="device-form-heading">Log today’s reading</h2>
+    <form class="quick" id="device-form">
+      <fieldset id="device-inputs" disabled>
+        <label>Book title (optional)<input name="title" maxlength="120" autocomplete="off"></label>
+        <label>Pages<input name="pages" type="number" min="0" max="10000" step="1" inputmode="numeric"></label>
+        <label>Minutes<input name="minutes" type="number" min="0" max="1440" step="1" inputmode="numeric"></label>
+        <button type="submit">Save on this device</button>
+      </fieldset>
+    </form>
+    <p id="device-status" class="small" role="status"></p>
+  </section>
+  <section class="card" aria-labelledby="device-history-heading">
+    <h2 id="device-history-heading">My progress</h2>
+    <p id="device-progress"></p>
+    <h3>Recent sessions</h3>
+    <ul id="device-history" class="log"></ul>
+    <p id="device-empty" class="muted">Nothing logged on this device yet.</p>
+    <button class="ghost" type="button" id="device-clear" disabled>Clear this device log</button>
+  </section>
+</main>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/visitor.js"></script>
+</body>
+</html>
